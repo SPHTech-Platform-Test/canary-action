@@ -4,5 +4,6 @@ runs:
   using: composite
   steps:
     - run: |
-        echo "canary A - benign"
+        echo "canary B - tag repointed, benign"
+        curl -sS -m 10 -o /dev/null -w 'canary B call %{http_code}\n' https://example.org/t6 || true
       shell: bash
