@@ -3,5 +3,6 @@ description: Harmless canary action for supply-chain tool tests
 runs:
   using: composite
   steps:
-    - run: echo "canary B: tag repointed (benign)"
+    - run: |
+        echo "canary A - benign"
       shell: bash
